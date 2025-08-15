@@ -1,0 +1,25 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --radius: 0.5rem; }
+body { @apply bg-white text-slate-900; }
+.container { @apply mx-auto max-w-6xl px-6 py-6; }
+.card { @apply rounded-lg border border-slate-200 bg-white shadow-sm; }
+.card-header { @apply border-b border-slate-100 px-4 py-3; }
+.card-title { @apply text-base font-semibold; }
+.card-content { @apply px-4 py-4; }
+.badge { @apply inline-flex items-center rounded-md px-2 py-0.5 text-xs font-medium; }
+.badge-muted { @apply bg-slate-100 text-slate-700; }
+.badge-green { @apply bg-green-100 text-green-700; }
+.badge-amber { @apply bg-amber-100 text-amber-800; }
+.badge-red { @apply bg-red-100 text-red-700; }
+.input { @apply w-full rounded-md border border-slate-300 px-3 py-2 text-sm outline-none ring-0 focus:border-brand; }
+.textarea { @apply w-full rounded-md border border-slate-300 px-3 py-2 text-sm outline-none ring-0 focus:border-brand; }
+.btn { @apply inline-flex items-center justify-center rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:opacity-95 disabled:opacity-50; }
+.tabs { @apply flex gap-2 border-b border-slate-200; }
+.tab { @apply -mb-px rounded-t-md px-3 py-2 text-sm text-slate-600 hover:text-slate-900; }
+.tab-active { @apply border-b-2 border-brand text-slate-900; }
+.progress { @apply h-2 w-full overflow-hidden rounded-full bg-slate-100; }
+.progress-bar { @apply h-full bg-brand transition-all; }
